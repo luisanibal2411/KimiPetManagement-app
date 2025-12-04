@@ -1,0 +1,8 @@
+{
+  "name": "KimiPet Management",
+  "description": "Internal management system for KimiPet pet store. Tracks inventory, health records, sales, and costs with AI-powered insights.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
